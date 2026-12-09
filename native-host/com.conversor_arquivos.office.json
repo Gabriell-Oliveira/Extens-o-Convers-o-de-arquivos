@@ -1,0 +1,9 @@
+{
+    "name":  "com.conversor_arquivos.office",
+    "description":  "Auxiliar do Conversor de Arquivos (LibreOffice)",
+    "path":  "C:\\Users\\BIEL\\Desktop\\Programacao\\extensions\\conversor-de-arquivos\\native-host\\conversor_host.bat",
+    "type":  "stdio",
+    "allowed_origins":  [
+                            "chrome-extension://jkhladaafcmckibfiiblblllifjddbjb/"
+                        ]
+}

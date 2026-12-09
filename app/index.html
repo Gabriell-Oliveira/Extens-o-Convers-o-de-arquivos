@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Conversor de Arquivos</title>
+  <link rel="icon" href="../icons/icon32.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#" class="brand" title="Início">
+      <img src="../icons/icon48.png" alt="" width="32" height="32">
+      <span>Conversor de Arquivos</span>
+    </a>
+    <span class="badge-local" title="Nenhum arquivo é enviado para a internet">🔒 100% local</span>
+  </header>
+
+  <main id="app">
+    <!-- Tela inicial -->
+    <section id="home" class="view">
+      <div class="hero">
+        <h1>Todas as ferramentas de PDF e imagem em um só lugar</h1>
+        <p>Tudo é processado no seu computador. Seus arquivos nunca saem do navegador.</p>
+      </div>
+      <div id="tool-grid" class="tool-grid"></div>
+    </section>
+
+    <!-- Tela de uma ferramenta -->
+    <section id="tool" class="view" hidden>
+      <div class="tool-head">
+        <a href="#" class="back">← Voltar</a>
+        <h2 id="tool-title"></h2>
+        <p id="tool-desc" class="muted"></p>
+      </div>
+      <div id="tool-body" class="tool-body"></div>
+    </section>
+  </main>
+
+  <!-- Progresso (modal) -->
+  <div id="progress" class="overlay" hidden>
+    <div class="progress-card" role="dialog" aria-modal="true" aria-labelledby="progress-title">
+      <h3 id="progress-title">Processando…</h3>
+      <div class="bar"><div id="progress-fill"></div></div>
+      <div class="progress-info">
+        <span id="progress-label"></span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <button id="progress-cancel" class="btn btn-ghost">Cancelar</button>
+    </div>
+  </div>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

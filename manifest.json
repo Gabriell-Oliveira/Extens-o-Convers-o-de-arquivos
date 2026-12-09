@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Conversor de Arquivos",
+  "version": "1.2.0",
+  "description": "Converta imagens, PDFs e documentos do Office no seu computador: juntar, dividir, girar, comprimir, assinar e PDF para Word/Excel.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqq40mrmKCCr0pfWfMoruP+dDWyIWk3HzSHeYgtumh8DwVGoSMY1nFCq7mkcJRXKmFYBJ0BuhvKBQ90yLhH1mILBdi6dHgiRxLoyFaNQROL1+i1eHHUQMw3RlLtEvHiC3pUrWZ5RlPB2tGVLbtS5SrMFr4iHIO8Da6+Exbos4z5lQ9UHseVqBYo+8M9HoxDcMH0///KOxZn6liwgYhxGtiebKIS7wG8B3Rsa9RAo2Lt6xe0ttRdpRySjVB0XqThekbRB4eGGU7CY7VX0k8nZyyYq5A95l/BsBQyjgUx4h5gfUmAkExyaftd1du5KECdk8z+2jkLA0GPLr3NOtujLlQQIDAQAB",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_title": "Abrir Conversor de Arquivos",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; object-src 'none'; connect-src 'self'; img-src 'self' blob: data:; font-src 'self' data: blob:; style-src 'self'; media-src 'none'; frame-src 'none'; frame-ancestors 'none'; form-action 'none'; base-uri 'none'"
+  }
+}
